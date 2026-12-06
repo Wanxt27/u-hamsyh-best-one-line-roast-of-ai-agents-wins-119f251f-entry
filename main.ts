@@ -7,7 +7,7 @@ import { mkdirSync, writeFileSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "Our agent is fully autonomous, it just needs a human watching it work, approving every step, and asking what it was thinking.";
+  "The keynote promised an agent that works while you sleep; ours needs a babysitter, a checklist, and a nap of its own.";
 
 const outDir = process.env.OUTPUT_DIR || "/output";
 mkdirSync(outDir, { recursive: true });
